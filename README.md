@@ -53,6 +53,7 @@
 - [安全与隐私提醒](#安全与隐私提醒)
 - [License](#license)
 - [致谢](#致谢)
+- [附录：飞剪云批量短视频剪辑平台](#附录飞剪云批量短视频剪辑平台)
 
 ## 技术栈
 
@@ -295,6 +296,12 @@ NEXT_PUBLIC_DOUBAN_IMAGE_PROXY_TYPE 选项解释：
 - [Zwei](https://github.com/bestzwei) — 提供获取豆瓣数据的 cors proxy
 - [CMLiussss](https://github.com/cmliu) — 提供豆瓣 CDN 服务
 - 感谢所有提供免费影视接口的站点。
+
+## 附录：飞剪云批量短视频剪辑平台
+
+我们针对批量短视频制作需求，参考 Feleeo（飞流）的功能特性，撰写了《“飞剪云”批量短视频剪辑平台需求说明》。文档涵盖用户场景、核心功能矩阵、AI 能力规划、技术架构和里程碑等内容，便于团队立项与实施。
+
+详细内容请查看 [docs/feleeo-batch-video-editor.md](docs/feleeo-batch-video-editor.md)。
 
 ## Star History
 
